@@ -1,0 +1,7 @@
+research_question,evidence_source,better_value_per_1000_words,lower_value_per_1000_words,difference,answer,interpretation
+RQ1: Do better submissions discuss funding more?,Theme analysis,10.52,8.93,1.59,Yes,"Yes. The better-rated group scored 1.59 mentions per 1,000 words higher for funding grants."
+RQ2: Do better submissions discuss industry partnerships more?,Theme analysis,7.06,5.53,1.53,Yes,"Yes. The better-rated group scored 1.53 mentions per 1,000 words higher for industry partnerships."
+RQ3: Do better submissions discuss facilities and infrastructure more?,Theme analysis,4.67,3.56,1.11,Yes,"Yes. The better-rated group scored 1.11 mentions per 1,000 words higher for facilities infrastructure."
+RQ4: Do better submissions discuss people and research culture more?,Theme analysis,13.76,13.27,0.5,Yes,"Yes. The better-rated group scored 0.5 mentions per 1,000 words higher for people culture."
+RQ5: Do better submissions discuss impact and engagement more?,Theme analysis,10.19,9.82,0.38,Yes,"Yes. The better-rated group scored 0.38 mentions per 1,000 words higher for impact engagement."
+"RQ6: Do better submissions contain a distinctive topic around doctoral training, funding or research development?",LDA topic modelling,0.2,0.119,0.081,Yes,"The most better-associated topic was Topic 6, containing: phd, security, epsrc, digital, software, cyber, ieee, lab, ic, phd student, eps, paper."

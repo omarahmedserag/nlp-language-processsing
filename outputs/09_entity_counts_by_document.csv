@@ -1,0 +1,377 @@
+group,level,university,filename,entity,count,per_1000_words
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,UKRI,11,0.9691629955947136
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,EPSRC,15,1.3215859030837005
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,NERC,1,0.0881057268722467
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,MRC,2,0.1762114537444934
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Innovate UK,4,0.3524229074889868
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Royal Society,1,0.0881057268722467
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Alan Turing Institute,1,0.0881057268722467
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Turing,3,0.2643171806167401
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,NHS,9,0.7929515418502202
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Athena SWAN,3,0.2643171806167401
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,CDT,13,1.145374449339207
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,Knowledge Exchange,2,0.1762114537444934
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,EPSRC,3,0.4921259842519685
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,MRC,2,0.32808398950131235
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,Research England,2,0.32808398950131235
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,Innovate UK,1,0.16404199475065617
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,Turing,1,0.16404199475065617
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,NHS,3,0.4921259842519685
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,Athena SWAN,1,0.16404199475065617
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,Knowledge Exchange,6,0.984251968503937
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,UKRI,3,0.26785714285714285
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,EPSRC,21,1.875
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,Innovate UK,1,0.08928571428571429
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,Royal Society,3,0.26785714285714285
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,Alan Turing Institute,2,0.17857142857142858
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,Turing,5,0.4464285714285714
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,NHS,2,0.17857142857142858
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,Athena SWAN,1,0.08928571428571429
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,CDT,1,0.08928571428571429
+better,institution,University Of York,Institution environment statement - University of York.pdf,UKRI,4,0.7428040854224698
+better,institution,University Of York,Institution environment statement - University of York.pdf,EPSRC,3,0.5571030640668524
+better,institution,University Of York,Institution environment statement - University of York.pdf,AHRC,3,0.5571030640668524
+better,institution,University Of York,Institution environment statement - University of York.pdf,ESRC,2,0.3714020427112349
+better,institution,University Of York,Institution environment statement - University of York.pdf,BBSRC,2,0.3714020427112349
+better,institution,University Of York,Institution environment statement - University of York.pdf,NERC,2,0.3714020427112349
+better,institution,University Of York,Institution environment statement - University of York.pdf,European Commission,1,0.18570102135561745
+better,institution,University Of York,Institution environment statement - University of York.pdf,NHS,1,0.18570102135561745
+better,institution,University Of York,Institution environment statement - University of York.pdf,Athena SWAN,4,0.7428040854224698
+better,institution,University Of York,Institution environment statement - University of York.pdf,Doctoral Training,3,0.5571030640668524
+better,institution,University Of York,Institution environment statement - University of York.pdf,Knowledge Exchange,3,0.5571030640668524
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,UKRI,6,1.0348395998620215
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,EPSRC,4,0.6898930665746809
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,MRC,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Research England,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Horizon,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Royal Society,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Alan Turing Institute,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Turing,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,NHS,2,0.34494653328734043
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Athena SWAN,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Advance HE,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Doctoral Training,1,0.17247326664367021
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,Knowledge Exchange,1,0.17247326664367021
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,UKRI,8,0.6741383668998062
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,EPSRC,32,2.696553467599225
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,AHRC,2,0.16853459172495155
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,BBSRC,1,0.08426729586247578
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Research England,1,0.08426729586247578
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Innovate UK,2,0.16853459172495155
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Horizon,1,0.08426729586247578
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Royal Society,3,0.25280188758742733
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Turing,1,0.08426729586247578
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,NHS,13,1.095474846212185
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Athena SWAN,4,0.3370691834499031
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,CDT,12,1.0112075503497093
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Doctoral Training,2,0.16853459172495155
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,Knowledge Exchange,3,0.25280188758742733
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,UKRI,1,0.11691804045364199
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,EPSRC,18,2.104524728165556
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,ESRC,1,0.11691804045364199
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,BBSRC,3,0.350754121360926
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,NERC,3,0.350754121360926
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,MRC,3,0.350754121360926
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,Innovate UK,1,0.11691804045364199
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,Royal Society,1,0.11691804045364199
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,NHS,5,0.5845902022682099
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,Athena SWAN,4,0.46767216181456794
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,Doctoral Training,3,0.350754121360926
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,Knowledge Exchange,4,0.46767216181456794
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,UKRI,1,0.1784758165268606
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,EPSRC,8,1.4278065322148847
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,AHRC,1,0.1784758165268606
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,ESRC,4,0.7139032661074424
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,NERC,1,0.1784758165268606
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,STFC,2,0.3569516330537212
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,Research England,3,0.5354274495805819
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,NHS,2,0.3569516330537212
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,Athena SWAN,4,0.7139032661074424
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,Doctoral Training,2,0.3569516330537212
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",UKRI,7,1.2493307156880245
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",EPSRC,9,1.6062823487417455
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",AHRC,3,0.5354274495805819
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",ESRC,3,0.5354274495805819
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",BBSRC,4,0.7139032661074424
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Research England,3,0.5354274495805819
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Innovate UK,2,0.3569516330537212
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Horizon,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",European Commission,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Royal Society,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",NHS,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Athena SWAN,3,0.5354274495805819
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Advance HE,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",CDT,1,0.1784758165268606
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Doctoral Training,4,0.7139032661074424
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",Knowledge Exchange,5,0.8923790826343031
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,UKRI,2,0.32504469364537625
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,EPSRC,4,0.6500893872907525
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,AHRC,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,ESRC,2,0.32504469364537625
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,STFC,2,0.32504469364537625
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,European Commission,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Royal Society,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Alan Turing Institute,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Turing,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,NHS,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Athena SWAN,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,CDT,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Doctoral Training,1,0.16252234682268812
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,Knowledge Exchange,1,0.16252234682268812
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,UKRI,14,1.0896637608966375
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,EPSRC,18,1.4009962640099627
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,ESRC,2,0.15566625155666253
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,BBSRC,2,0.15566625155666253
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,MRC,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,STFC,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Research England,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,European Commission,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Royal Society,6,0.4669987546699876
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Alan Turing Institute,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Turing,6,0.4669987546699876
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,NHS,4,0.31133250311332505
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Athena SWAN,2,0.15566625155666253
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,CDT,6,0.4669987546699876
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Doctoral Training,1,0.07783312577833126
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,Knowledge Exchange,3,0.2334993773349938
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,UKRI,5,0.5119803399549457
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,EPSRC,14,1.4335449518738481
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,Innovate UK,2,0.2047921359819783
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,Horizon,1,0.10239606799098915
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,European Commission,3,0.3071882039729674
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,Royal Society,2,0.2047921359819783
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,NHS,2,0.2047921359819783
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,Athena SWAN,4,0.4095842719639566
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,CDT,5,0.5119803399549457
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,Doctoral Training,1,0.10239606799098915
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,UKRI,4,0.3655972945800201
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,EPSRC,8,0.7311945891600402
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,ESRC,1,0.09139932364500503
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,Research England,1,0.09139932364500503
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,Royal Society,2,0.18279864729001005
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,NHS,3,0.2741979709350151
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,Athena SWAN,3,0.2741979709350151
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,CDT,2,0.18279864729001005
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,Doctoral Training,1,0.09139932364500503
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,Knowledge Exchange,4,0.3655972945800201
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,UKRI,2,0.41814760610495505
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,EPSRC,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,AHRC,4,0.8362952122099101
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,ESRC,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,BBSRC,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,NERC,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,MRC,2,0.41814760610495505
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,Horizon,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,NHS,3,0.6272214091574326
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,Athena SWAN,1,0.20907380305247752
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,Knowledge Exchange,4,0.8362952122099101
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,UKRI,4,0.33789491468153404
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,EPSRC,52,4.392633890859942
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,AHRC,3,0.25342118601115055
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,MRC,2,0.16894745734076702
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Research England,2,0.16894745734076702
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Innovate UK,4,0.33789491468153404
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Horizon,1,0.08447372867038351
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Royal Society,6,0.5068423720223011
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Alan Turing Institute,2,0.16894745734076702
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Turing,4,0.33789491468153404
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,NHS,1,0.08447372867038351
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,CDT,16,1.3515796587261362
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,Doctoral Training,3,0.25342118601115055
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",UKRI,5,0.4429482636428065
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",EPSRC,37,3.277817150956768
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",AHRC,3,0.2657689581856839
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",BBSRC,6,0.5315379163713678
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",NERC,2,0.17717930545712263
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",MRC,4,0.35435861091424525
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Innovate UK,3,0.2657689581856839
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Horizon,28,2.4805102763997167
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",European Commission,2,0.17717930545712263
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Royal Society,4,0.35435861091424525
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Turing,1,0.08858965272856131
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",NHS,1,0.08858965272856131
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Athena SWAN,3,0.2657689581856839
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",CDT,13,1.1516654854712969
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Doctoral Training,2,0.17717930545712263
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",Knowledge Exchange,4,0.35435861091424525
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,UKRI,5,0.8914244963451595
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,EPSRC,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,AHRC,2,0.35656979853806386
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,ESRC,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,NERC,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Research England,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Horizon,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Royal Society,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,NHS,1,0.17828489926903193
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Athena SWAN,2,0.35656979853806386
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Doctoral Training,2,0.35656979853806386
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,Knowledge Exchange,2,0.35656979853806386
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,UKRI,9,1.5267175572519083
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,EPSRC,11,1.8659881255301103
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,ESRC,3,0.5089058524173028
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,BBSRC,2,0.33927056827820185
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,MRC,2,0.33927056827820185
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,STFC,2,0.33927056827820185
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,Research England,1,0.16963528413910092
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,Innovate UK,1,0.16963528413910092
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,Horizon,1,0.16963528413910092
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,Turing,2,0.33927056827820185
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,NHS,5,0.8481764206955047
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,CDT,3,0.5089058524173028
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,Doctoral Training,2,0.33927056827820185
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,EPSRC,9,1.0685029087023625
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,BBSRC,3,0.35616763623412084
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,MRC,1,0.11872254541137363
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,Innovate UK,3,0.35616763623412084
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,Horizon,3,0.35616763623412084
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,NHS,1,0.11872254541137363
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,Athena SWAN,2,0.23744509082274726
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,Advance HE,1,0.11872254541137363
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,AHRC,2,0.4131377814501136
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,BBSRC,2,0.4131377814501136
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Horizon,1,0.2065688907250568
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Royal Society,2,0.4131377814501136
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Athena SWAN,3,0.6197066721751704
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Advance HE,1,0.2065688907250568
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Doctoral Training,5,1.032844453625284
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,Knowledge Exchange,3,0.6197066721751704
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,UKRI,5,1.0364842454394694
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Research England,2,0.41459369817578773
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Innovate UK,1,0.20729684908789386
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Athena SWAN,3,0.6218905472636815
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Advance HE,1,0.20729684908789386
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Doctoral Training,1,0.20729684908789386
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,Knowledge Exchange,7,1.451077943615257
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,ESRC,1,0.22988505747126436
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,Innovate UK,2,0.45977011494252873
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,Horizon,1,0.22988505747126436
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,NHS,1,0.22988505747126436
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,Athena SWAN,2,0.45977011494252873
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,Doctoral Training,1,0.22988505747126436
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,Knowledge Exchange,1,0.22988505747126436
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,EPSRC,2,0.30954960532425324
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,Innovate UK,7,1.0834236186348862
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,European Commission,4,0.6190992106485065
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,NHS,1,0.15477480266212662
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,Athena SWAN,2,0.30954960532425324
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,Knowledge Exchange,6,0.9286488159727596
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,UKRI,4,0.9438414346389807
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,EPSRC,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,AHRC,2,0.47192071731949037
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,ESRC,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,NERC,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,Innovate UK,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,Horizon,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,Athena SWAN,1,0.23596035865974518
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,Knowledge Exchange,8,1.8876828692779615
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,UKRI,1,0.1877581674802854
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,EPSRC,10,1.877581674802854
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,AHRC,4,0.7510326699211416
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,NERC,1,0.1877581674802854
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,STFC,1,0.1877581674802854
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,NHS,2,0.3755163349605708
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,Athena SWAN,2,0.3755163349605708
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,Advance HE,2,0.3755163349605708
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,CDT,1,0.1877581674802854
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,Knowledge Exchange,2,0.3755163349605708
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,UKRI,4,0.415541242468315
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,EPSRC,12,1.246623727404945
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,ESRC,1,0.10388531061707874
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,BBSRC,7,0.7271971743195512
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,MRC,2,0.2077706212341575
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,STFC,1,0.10388531061707874
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,Innovate UK,9,0.9349677955537087
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,Horizon,1,0.10388531061707874
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,European Commission,3,0.31165593185123625
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,Royal Society,9,0.9349677955537087
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,NHS,7,0.7271971743195512
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,Athena SWAN,1,0.10388531061707874
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,Knowledge Exchange,7,0.7271971743195512
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,UKRI,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,EPSRC,7,0.8160410352063419
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,ESRC,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,BBSRC,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Research England,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Innovate UK,4,0.4663091629750524
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Horizon,4,0.4663091629750524
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Royal Society,2,0.2331545814875262
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,NHS,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Athena SWAN,4,0.4663091629750524
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Advance HE,1,0.1165772907437631
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,Knowledge Exchange,2,0.2331545814875262
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,UKRI,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,EPSRC,6,0.5861092116831103
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,ESRC,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,BBSRC,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Innovate UK,2,0.19536973722770343
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Horizon,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,European Commission,4,0.39073947445540685
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Royal Society,3,0.2930546058415551
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,NHS,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Athena SWAN,6,0.5861092116831103
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Advance HE,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Doctoral Training,1,0.09768486861385171
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,Knowledge Exchange,9,0.8791638175246654
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,UKRI,1,0.20881186051367717
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,NHS,2,0.41762372102735434
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,Athena SWAN,3,0.6264355815410315
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,Knowledge Exchange,1,0.20881186051367717
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,UKRI,6,1.0729613733905579
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,EPSRC,1,0.17882689556509299
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,AHRC,6,1.0729613733905579
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,ESRC,5,0.894134477825465
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,NERC,1,0.17882689556509299
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,MRC,1,0.17882689556509299
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,NHS,1,0.17882689556509299
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,Advance HE,1,0.17882689556509299
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,Doctoral Training,3,0.5364806866952789
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,Knowledge Exchange,9,1.609442060085837
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,EPSRC,4,0.47653085537288536
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,Innovate UK,12,1.4295925661186561
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,Royal Society,1,0.11913271384322134
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,NHS,5,0.5956635692161067
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,Knowledge Exchange,2,0.23826542768644268
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,UKRI,3,0.32747516646654296
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,EPSRC,6,0.6549503329330859
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,AHRC,4,0.43663355528872394
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,ESRC,1,0.10915838882218099
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,BBSRC,1,0.10915838882218099
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,MRC,2,0.21831677764436197
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,Innovate UK,1,0.10915838882218099
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,Horizon,2,0.21831677764436197
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,Turing,1,0.10915838882218099
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,Athena SWAN,3,0.32747516646654296
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,Knowledge Exchange,5,0.5457919441109049
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,UKRI,3,0.6345177664974618
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,AHRC,1,0.21150592216582065
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,ESRC,1,0.21150592216582065
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,BBSRC,2,0.4230118443316413
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,NERC,1,0.21150592216582065
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,MRC,1,0.21150592216582065
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,Athena SWAN,2,0.4230118443316413
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,Doctoral Training,1,0.21150592216582065
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,Knowledge Exchange,2,0.4230118443316413
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,UKRI,3,0.3211303789338471
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,EPSRC,4,0.42817383857846286
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,Research England,3,0.3211303789338471
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,Innovate UK,6,0.6422607578676942
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,Royal Society,1,0.10704345964461572
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,NHS,5,0.5352172982230785
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,Athena SWAN,2,0.21408691928923143
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,Doctoral Training,1,0.10704345964461572
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,UKRI,2,0.17445917655268667
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,EPSRC,13,1.1339846475924633
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,Innovate UK,3,0.26168876482903003
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,Alan Turing Institute,1,0.08722958827634333
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,Turing,1,0.08722958827634333
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,NHS,4,0.34891835310537334
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,Athena SWAN,1,0.08722958827634333
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,Knowledge Exchange,1,0.08722958827634333
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,UKRI,4,0.7142857142857143
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,MRC,1,0.17857142857142858
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,STFC,1,0.17857142857142858
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,Research England,1,0.17857142857142858
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,Innovate UK,1,0.17857142857142858
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,Athena SWAN,1,0.17857142857142858
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,Doctoral Training,3,0.5357142857142857
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,Knowledge Exchange,5,0.8928571428571428

@@ -1,0 +1,20 @@
+analysis,finding,better_value,lower_value,difference,interpretation
+Theme frequency,funding_grants,10.52,8.93,1.59,This theme appears more frequently in the better-rated Environment group.
+Theme frequency,industry_partnerships,7.06,5.53,1.53,This theme appears more frequently in the better-rated Environment group.
+Theme frequency,facilities_infrastructure,4.67,3.56,1.11,This theme appears more frequently in the better-rated Environment group.
+Theme frequency,people_culture,13.76,13.27,0.5,This theme appears more frequently in the better-rated Environment group.
+Theme frequency,impact_engagement,10.19,9.82,0.38,This theme appears more frequently in the better-rated Environment group.
+Theme frequency,edi_inclusion,4.48,4.15,0.33,This theme appears more frequently in the better-rated Environment group.
+TF-IDF distinctive terms,arm,0.0265,0.0,0.0265,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,cdts,0.0256,0.0,0.0256,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,furber,0.0244,0.0,0.0244,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,trucco,0.0244,0.0,0.0244,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,iaa,0.0241,0.0,0.0241,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,ramchurn,0.0241,0.0,0.0241,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,digital economy,0.0239,0.0,0.0239,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,arg,0.0239,0.0,0.0239,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,goble,0.0239,0.0,0.0239,This term is more distinctive in better-rated submissions.
+TF-IDF distinctive terms,arg tech,0.0239,0.0,0.0239,This term is more distinctive in better-rated submissions.
+Topic modelling,"Topic 6: phd, security, epsrc, digital, software, cyber, ieee, lab, ic, phd student, eps, paper",0.2,0.119,0.081,This topic is more prominent in the better-rated Environment group.
+Topic modelling,"Topic 4: theme, paragraph, critical, vision, visiting, autonomous, departmental, aim, pgr, fellowship, lab, robotics",0.063,0.0,0.063,This topic is more prominent in the better-rated Environment group.
+Topic modelling,"Topic 1: pgr, edi, commitment, enterprise, pgrs, growth, rke, college, concordat, scheme, city, public engagement",0.508,0.448,0.06,This topic is more prominent in the better-rated Environment group.

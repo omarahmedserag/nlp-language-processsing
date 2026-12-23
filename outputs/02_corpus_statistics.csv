@@ -1,0 +1,5 @@
+group,level,documents,mean_raw_words,total_raw_words,mean_clean_words,total_clean_words
+better,institution,9,5658.33,50925,2942.56,26483
+better,unit,9,11072.33,99651,5818.89,52370
+lower,institution,9,4920.89,44288,2504.67,22542
+lower,unit,9,9076.22,81686,4685.0,42165

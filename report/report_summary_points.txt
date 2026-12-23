@@ -1,0 +1,65 @@
+COMP7028 NLP Project Summary
+============================
+
+Project aim:
+Analyse REF2021 Environment Statements to identify patterns that may help Kent improve future Environment performance.
+
+Methods used:
+- PDF text extraction
+- Text preprocessing: tokenisation, lowercasing, stopword removal and lemmatisation
+- Corpus statistics
+- TF-IDF interpretation
+- N-gram analysis
+- Theme dictionary analysis
+- LDA topic modelling
+- Semantic similarity using TF-IDF + SVD embeddings
+- Key entity counts
+
+Top theme comparison:
+group                      better  lower  better_minus_lower
+theme
+funding_grants              10.52   8.93                1.59
+industry_partnerships        7.06   5.53                1.53
+facilities_infrastructure    4.67   3.56                1.11
+people_culture              13.76  13.27                0.50
+impact_engagement           10.19   9.82                0.38
+edi_inclusion                4.48   4.15                0.33
+strategy_governance          7.21   7.09                0.12
+international                4.84   4.95               -0.11
+doctoral_pgr_training        6.17   6.92               -0.74
+
+Top better-group TF-IDF terms:
+           term  better_tfidf  lower_tfidf  better_minus_lower  lower_minus_better
+            arm      0.026476          0.0            0.026476           -0.026476
+           cdts      0.025612          0.0            0.025612           -0.025612
+         furber      0.024369          0.0            0.024369           -0.024369
+         trucco      0.024369          0.0            0.024369           -0.024369
+            iaa      0.024134          0.0            0.024134           -0.024134
+       ramchurn      0.024134          0.0            0.024134           -0.024134
+digital economy      0.023888          0.0            0.023888           -0.023888
+            arg      0.023888          0.0            0.023888           -0.023888
+          goble      0.023888          0.0            0.023888           -0.023888
+       arg tech      0.023888          0.0            0.023888           -0.023888
+            jay      0.023362          0.0            0.023362           -0.023362
+       mcintosh      0.023362          0.0            0.023362           -0.023362
+speech language      0.023362          0.0            0.023362           -0.023362
+ mcintosh smith      0.023362          0.0            0.023362           -0.023362
+      schraefel      0.022784          0.0            0.022784           -0.022784
+
+LDA topics:
+  topic                                                                                                     top_words
+Topic 1      pgr, edi, commitment, enterprise, pgrs, growth, rke, college, concordat, scheme, city, public engagement
+Topic 2       gbp, pgr, pgrs, csm, software, fte, principle, fellowship, computational, epsrc, modelling, appointment
+Topic 3 ntu, phd, ieee, london, user, journal, security, smart, workshop, supervisor, international conference, chair
+Topic 4   theme, paragraph, critical, vision, visiting, autonomous, departmental, aim, pgr, fellowship, lab, robotics
+Topic 5         epsrc, theme, college, ieee, phd, ljmu, intelligence, software, appointment, fellowship, machine, pgr
+Topic 6                        phd, security, epsrc, digital, software, cyber, ieee, lab, ic, phd student, eps, paper
+
+Recommendations:
+1. Strengthen evidence around funding grants: better-rated submissions mention this theme 1.59 more times per 1,000 words on average.
+2. Strengthen evidence around industry partnerships: better-rated submissions mention this theme 1.53 more times per 1,000 words on average.
+3. Strengthen evidence around facilities infrastructure: better-rated submissions mention this theme 1.11 more times per 1,000 words on average.
+4. Strengthen evidence around people culture: better-rated submissions mention this theme 0.50 more times per 1,000 words on average.
+5. Strengthen evidence around impact engagement: better-rated submissions mention this theme 0.38 more times per 1,000 words on average.
+6. Use more evidence-rich language around the themes that distinguish stronger submissions. The most distinctive better-group TF-IDF terms include: arm, cdts, furber, trucco, iaa, ramchurn, digital economy, arg.
+7. Prioritise unit-level evidence, because the assignment asks whether Computing-unit statements show patterns that explain stronger Environment performance.

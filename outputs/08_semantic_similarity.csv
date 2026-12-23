@@ -1,0 +1,37 @@
+group,level,university,filename,similarity_to_better,similarity_to_lower,semantic_gap_better_minus_lower
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,0.5850085786939336,0.4620273313120303,0.12298124738190336
+better,institution,University Of York,Institution environment statement - University of York.pdf,0.5367178293935169,0.41615500160518637,0.1205628277883305
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,0.5871519839996499,0.4716961303628978,0.11545585363675204
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,0.5358633182278341,0.4231467142418526,0.11271660398598149
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,0.556965537624888,0.4463392122378899,0.11062632538699807
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,0.5438650197501033,0.4334365114871838,0.11042850826291944
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,0.5391174249709252,0.43061622045160347,0.10850120451932171
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",0.5486995289711116,0.44101939545808483,0.1076801335130268
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",0.5563873112472412,0.4492609195963173,0.10712639165092386
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,0.5215800434945905,0.41531733218927114,0.10626271130531939
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,0.5567137561763397,0.4517039954052833,0.10500976077105639
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,0.5558939396033267,0.45186855386660557,0.1040253857367211
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,0.5372882748943173,0.4359377182622571,0.10135055663206022
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,0.5504508140442743,0.450174443400456,0.10027637064381834
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,0.5676882939617108,0.4676775145067158,0.10001077945499504
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,0.5373836496096036,0.4399993032586323,0.09738434635097132
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,0.5780226925814468,0.48439667837276124,0.09362601420868555
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,0.5320836270566761,0.44311184796753744,0.08897177908913867
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,0.4199823335044508,0.4923298463531341,-0.07234751284868329
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,0.5008312633324423,0.5833843311219629,-0.08255306778952054
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,0.4327373474003691,0.5162320807590874,-0.08349473335871832
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,0.42802826682443923,0.5125113012553647,-0.08448303443092547
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,0.42888901236726007,0.5143368376916672,-0.08544782532440709
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,0.40303051017187697,0.49059096114368134,-0.08756045097180437
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,0.40650977434284863,0.4957039798529424,-0.08919420551009377
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,0.42071563201653817,0.5153163383028195,-0.09460070628628137
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,0.4231174801198667,0.5198994478813974,-0.0967819677615307
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,0.3821004529327918,0.4807068728561806,-0.09860641992338876
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,0.4404109613653457,0.5440811607117331,-0.10367019934638738
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,0.3956719463862199,0.49957249996238456,-0.10390055357616468
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,0.4191045120254687,0.5297772795565211,-0.11067276753105237
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,0.3542377107696522,0.46498898638579883,-0.11075127561614662
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,0.4329468652750841,0.5453947935383762,-0.11244792826329209
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,0.37750399177029403,0.4950556667128425,-0.11755167494254848
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,0.3867787982288652,0.5073315274880509,-0.1205527292591857
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,0.5033886874572664,0.6524631639556998,-0.14907447649843342

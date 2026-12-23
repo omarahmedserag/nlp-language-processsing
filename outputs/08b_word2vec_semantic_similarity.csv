@@ -1,0 +1,37 @@
+group,level,university,filename,w2v_similarity_to_better,w2v_similarity_to_lower,w2v_semantic_gap_better_minus_lower
+better,unit,The University Of Sheffield 11,Unit environment statement - The University of Sheffield - 11.pdf,0.99507314,0.99322265,0.0018504858
+better,unit,"University Of Nottingham, The 11","Unit environment statement - University of Nottingham, The - 11.pdf",0.9941584,0.9925355,0.0016229153
+better,institution,The University Of Birmingham,Institution environment statement - The University of Birmingham.pdf,0.99782616,0.9964063,0.0014198422
+better,unit,The University Of Birmingham 11,Unit environment statement - The University of Birmingham - 11.pdf,0.9934912,0.9922752,0.0012159944
+better,unit,The University Of Lancaster 11,Unit environment statement - The University of Lancaster - 11.pdf,0.9983873,0.99720156,0.0011857152
+better,unit,University Of Bristol 11,Unit environment statement - University of Bristol - 11.pdf,0.9958928,0.9948506,0.0010422468
+better,institution,"University Of Nottingham, The","Institution environment statement - University of Nottingham, The.pdf",0.9958882,0.99486613,0.0010220408
+better,institution,University Of Dundee,Institution environment statement - University of Dundee.pdf,0.9958445,0.9949275,0.00091695786
+better,institution,The University Of Lancaster,Institution environment statement - The University of Lancaster.pdf,0.9958575,0.9949425,0.0009149909
+better,institution,The University Of Manchester,Institution environment statement - The University of Manchester.pdf,0.99586475,0.9950033,0.00086146593
+lower,unit,University Of Stirling 11,Unit environment statement - University of Stirling - 11.pdf,0.9909905,0.99017686,0.000813663
+lower,unit,Nottingham Trent University 11,Unit environment statement - Nottingham Trent University - 11.pdf,0.99744415,0.99665165,0.00079250336
+lower,unit,University Of East London 11,Unit environment statement - University of East London - 11.pdf,0.99157614,0.99115765,0.0004184842
+better,institution,University Of York,Institution environment statement - University of York.pdf,0.9954517,0.9950361,0.00041556358
+better,unit,University Of Southampton 11,Unit environment statement - University of Southampton - 11.pdf,0.9973621,0.9969797,0.0003823638
+lower,unit,Aston University 11,Unit environment statement - Aston University - 11.pdf,0.9991207,0.99878156,0.00033915043
+better,unit,University Of Dundee 11,Unit environment statement - University of Dundee - 11.pdf,0.9941266,0.9939927,0.00013393164
+better,institution,University Of Bristol,Institution environment statement - University of Bristol.pdf,0.9954628,0.99546397,-1.1920929e-06
+lower,unit,The University Of Huddersfield 11,Unit environment statement - The University of Huddersfield - 11.pdf,0.9949837,0.99498785,-4.172325e-06
+lower,institution,Nottingham Trent University,Institution environment statement - Nottingham Trent University.pdf,0.99565774,0.9957427,-8.493662e-05
+lower,unit,The University Of West London 11,Unit environment statement - The University of West London - 11.pdf,0.98708653,0.9871975,-0.00011098385
+better,unit,University Of York 11,Unit environment statement - University of York - 11.pdf,0.9973703,0.997494,-0.00012367964
+lower,institution,University Of East London,Institution environment statement - University of East London.pdf,0.99561596,0.9957973,-0.00018131733
+lower,institution,The University Of West London,Institution environment statement - The University of West London.pdf,0.9969761,0.99724674,-0.0002706647
+lower,institution,University Of Stirling,Institution environment statement - University of Stirling.pdf,0.99356043,0.99385935,-0.0002989173
+lower,unit,Manchester Metropolitan University 11,Unit environment statement - Manchester Metropolitan University - 11.pdf,0.99650526,0.9969688,-0.00046354532
+better,institution,University Of Southampton,Institution environment statement - University of Southampton.pdf,0.9950594,0.9955864,-0.00052702427
+better,institution,The University Of Sheffield,Institution environment statement - The University of Sheffield.pdf,0.9962867,0.9968417,-0.00055503845
+better,unit,The University Of Manchester 11,Unit environment statement - The University of Manchester - 11.pdf,0.9981029,0.99869376,-0.00059086084
+lower,unit,Liverpool John Moores University 11,Unit environment statement - Liverpool John Moores University - 11.pdf,0.9967098,0.9975246,-0.0008147955
+lower,institution,Liverpool John Moores University,Institution environment statement - Liverpool John Moores University.pdf,0.9946082,0.99543744,-0.0008292198
+lower,institution,Birkbeck College,Institution environment statement - Birkbeck College.pdf,0.99646103,0.99736834,-0.0009073019
+lower,unit,Birkbeck College 11,Unit environment statement - Birkbeck College - 11.pdf,0.9940742,0.9959163,-0.0018420815
+lower,institution,The University Of Huddersfield,Institution environment statement - The University of Huddersfield.pdf,0.9925072,0.99445677,-0.0019495487
+lower,institution,Aston University,Institution environment statement - Aston University.pdf,0.98939466,0.99165297,-0.0022583008
+lower,institution,Manchester Metropolitan University,Institution environment statement - Manchester Metropolitan University.pdf,0.9882756,0.9917941,-0.0035185218
